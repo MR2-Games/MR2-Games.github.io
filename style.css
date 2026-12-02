@@ -195,20 +195,10 @@ main {
     object-fit: cover;
 }
 .feature-body {
-    display: flex;
-    gap: 1.25rem;
-    align-items: flex-start;
-    padding: 1.5rem;
-}
-.app-icon {
-    flex: 0 0 auto;
-    width: 72px;
-    height: 72px;
-    border-radius: 18px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    padding: 1.5rem 1.5rem 1.25rem;
 }
 .feature h3 {
-    font-size: 1.35rem;
+    font-size: 1.4rem;
     font-weight: 800;
     line-height: 1.25;
 }
@@ -219,6 +209,9 @@ main {
     color: var(--text-muted);
     font-size: 0.9rem;
     margin: 0.15rem 0 0.6rem;
+}
+.feature-body p {
+    max-width: 640px;
 }
 
 .shots-mini {
@@ -238,8 +231,7 @@ main {
 
 @media (max-width: 560px) {
     .feature-body {
-        flex-direction: column;
-        padding: 1.25rem;
+        padding: 1.25rem 1.25rem 1rem;
     }
     .shots-mini {
         grid-template-columns: 1fr 1fr;
@@ -250,13 +242,35 @@ main {
     }
 }
 
-.more-note {
+/* Teaser für kommende Spiele: nur Name, keine Details */
+.teaser {
     margin-top: 1.25rem;
-    padding: 1.1rem 1.25rem;
-    border: 1px dashed #c9d3cc;
-    border-radius: 12px;
+    padding: 1.25rem 1.5rem;
+    border: 1px dashed #b9c9be;
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+.teaser h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-top: 0.5rem;
+}
+.teaser p {
     color: var(--text-muted);
     font-size: 0.95rem;
+}
+
+.pill {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.65rem;
+    border-radius: 99px;
+    color: var(--accent);
+    background: var(--accent-tint);
+    border: 1px solid #cfe6d8;
 }
 
 .contact-line {
@@ -271,163 +285,126 @@ main {
     font-weight: 600;
 }
 
-.game-head {
-    display: flex;
-    gap: 1.5rem;
-    align-items: flex-start;
-    padding: 1.5rem 0 2rem;
+.game-hero {
+    margin-top: 1rem;
 }
-.game-head .app-icon {
-    width: 112px;
-    height: 112px;
-    border-radius: 26px;
+.game-hero img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1024 / 500;
+    object-fit: cover;
+    border-radius: var(--radius);
 }
-.game-head h1 {
+
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 2.5rem;
+    padding: 2.25rem 0 1rem;
+}
+@media (max-width: 820px) {
+    .game-layout {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+}
+
+.game-main h1 {
     font-size: clamp(2rem, 6vw, 2.6rem);
     font-weight: 800;
     letter-spacing: -0.02em;
     line-height: 1.1;
 }
-.game-head .tagline {
-    font-size: 1.05rem;
-    margin-top: 0.35rem;
+.lead {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0.5rem 0 1.25rem;
 }
-.game-head .actions {
-    margin-top: 0.9rem;
-}
-.fineprint {
-    color: var(--text-subtle);
-    font-size: 0.82rem;
-    margin-top: 0.6rem;
+.game-main p {
+    margin-bottom: 1rem;
+    max-width: 640px;
 }
 
-@media (max-width: 560px) {
-    .game-head {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-    }
-    .game-head .app-icon {
-        width: 88px;
-        height: 88px;
-        border-radius: 22px;
-    }
+.highlights {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.highlights li {
+    padding-left: 1rem;
+    border-left: 3px solid var(--accent);
+}
+.highlights strong {
+    display: block;
+}
+.highlights span {
+    color: var(--text-muted);
 }
 
-/* Screenshot-Leiste wie im Play Store: seitlich wischen, am PC mit Pfeilen */
-.shots-wrap {
-    position: relative;
-}
-.shots-btn {
-    position: absolute;
-    top: calc(50% - 0.375rem);
-    transform: translateY(-50%);
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
+.factbox {
+    align-self: start;
+    background: var(--surface);
     border: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.95);
-    color: var(--text);
-    font-size: 1.4rem;
-    line-height: 1;
-    cursor: pointer;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-    display: flex;
-    align-items: center;
+    border-radius: 14px;
+    padding: 1.25rem 1.35rem 1.35rem;
+}
+.factbox h2 {
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+}
+.factbox dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.55rem 1rem;
+    font-size: 0.93rem;
+}
+.factbox dt {
+    color: var(--text-muted);
+}
+.factbox dd {
+    font-weight: 600;
+}
+.factbox .btn {
+    width: 100%;
     justify-content: center;
+    margin-top: 1.25rem;
 }
-.shots-btn:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-}
-.shots-prev { left: -14px; }
-.shots-next { right: -14px; }
-@media (max-width: 760px), (hover: none) {
-    .shots-btn { display: none; }
+.factbox .small-link {
+    display: block;
+    text-align: center;
+    font-size: 0.88rem;
+    margin-top: 0.75rem;
 }
 
-.shots {
-    display: flex;
-    gap: 0.75rem;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 0.75rem;
-    margin-bottom: 0.5rem;
-    -webkit-overflow-scrolling: touch;
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 1.25rem;
 }
-.shots a {
-    flex: 0 0 auto;
-    scroll-snap-align: start;
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
 }
-.shots img {
-    height: 270px;
-    width: auto;
+.gallery figure {
+    margin: 0;
+}
+.gallery img {
+    width: 100%;
+    height: auto;
     aspect-ratio: 16 / 9;
     border-radius: 12px;
     border: 1px solid var(--border);
 }
-@media (max-width: 560px) {
-    .shots img {
-        height: auto;
-        width: 82vw;
-    }
-}
-.shots-hint {
-    color: var(--text-subtle);
-    font-size: 0.85rem;
-    margin-bottom: 2rem;
-}
-
-.about p {
-    max-width: 680px;
-    margin-bottom: 1rem;
-}
-
-.feature-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
-    margin-top: 0.5rem;
-}
-@media (max-width: 640px) {
-    .feature-grid {
-        grid-template-columns: 1fr;
-    }
-}
-.feature-grid div {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 1.1rem 1.2rem;
-}
-.feature-grid h3 {
-    font-size: 1rem;
-    font-weight: 800;
-    margin-bottom: 0.3rem;
-}
-.feature-grid p {
+.gallery figcaption {
     color: var(--text-muted);
-    font-size: 0.94rem;
-}
-
-.facts {
-    list-style: none;
-    display: grid;
-    gap: 0.5rem;
-}
-.facts li {
-    padding-left: 1.6rem;
-    position: relative;
-}
-.facts li::before {
-    content: "";
-    position: absolute;
-    left: 0.2rem;
-    top: 0.55em;
-    width: 0.55rem;
-    height: 0.55rem;
-    border-radius: 50%;
-    background: var(--accent);
+    font-size: 0.92rem;
+    margin-top: 0.5rem;
 }
 
 /* ── FOOTER ── */
