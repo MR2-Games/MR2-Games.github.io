@@ -194,6 +194,10 @@ nav ul a.nav-active {
     font-size: 0.875rem;
     margin-bottom: 1rem;
 }
+.game-card p.game-card-langs {
+    font-size: 0.8rem;
+    margin-top: -0.5rem;
+}
 
 .badge {
     display: inline-block;
