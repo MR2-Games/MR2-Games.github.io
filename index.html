@@ -4,20 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MR2 Games – Indie Games for Mobile &amp; PC</title>
-  <meta name="description" content="MR2 Games – indie games for mobile and PC.">
+  <meta name="description" content="MR2 Games – indie games for mobile and PC. Our first game: TastyMeats, a match-3 puzzle on the grill.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
-    <a class="nav-brand" href="index.html">MR2 <span>Games</span></a>
-    <ul>
-      <li><a href="#games" class="nav-active" aria-current="page">Games</a></li>
-      <li><a href="privacy-policy.html">Privacy Policy</a></li>
-      <li><a href="imprint.html">Imprint</a></li>
-      <li><a href="mailto:contact@mr2games.com">Contact</a></li>
-    </ul>
-  </nav>
+  <header class="site-header">
+    <nav>
+      <a class="nav-brand" href="index.html">MR2 <span>Games</span></a>
+      <ul>
+        <li><a href="index.html#games" class="nav-active" aria-current="page">Games</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><a href="mailto:contact@mr2games.com">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
   <main>
     <section class="intro">
@@ -28,15 +30,33 @@
     <section class="section" id="games">
       <h2>Games</h2>
 
-      <article class="game-card">
-        <div class="game-card-icon" aria-hidden="true">🥩</div>
-        <div>
-          <h3>TastyMeats</h3>
-          <p class="game-meta">Match-3 puzzle · Android · English, Deutsch, Português</p>
-          <p>A sizzling match-3 puzzle! Match juicy meats, break ice blocks, and grill your way through 100+ levels.</p>
-          <span class="badge badge-live">Available on Google Play</span>
+      <article class="feature">
+        <a class="feature-banner" href="tastymeats.html">
+          <img src="games/tastymeats/banner.jpg" width="1024" height="500" alt="TastyMeats logo surrounded by grilled meats">
+        </a>
+        <div class="feature-body">
+          <img class="app-icon" src="games/tastymeats/icon.png" width="72" height="72" alt="TastyMeats app icon">
+          <div>
+            <h3><a href="tastymeats.html">TastyMeats</a></h3>
+            <p class="game-meta">Match-3 puzzle · Android · English, Deutsch, Português</p>
+            <p>Match-3 on the grill: help Smoky rebuild Grandpa's BBQ hall! Every win earns money, and that money grows the hall step by step.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.mr2games.tastymeats" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>
+                Get it on Google Play
+              </a>
+              <a class="btn btn-secondary" href="tastymeats.html">Screenshots &amp; details</a>
+            </div>
+          </div>
+        </div>
+        <div class="shots-mini">
+          <a href="tastymeats.html"><img src="games/tastymeats/screenshots/01_halle.jpg" width="1280" height="720" loading="lazy" alt="Grandpa's finished BBQ hall"></a>
+          <a href="tastymeats.html"><img src="games/tastymeats/screenshots/04_raketen.jpg" width="1280" height="720" loading="lazy" alt="Color bomb meets rocket on the grill"></a>
+          <a href="tastymeats.html"><img src="games/tastymeats/screenshots/03_stilwahl.jpg" width="1280" height="720" loading="lazy" alt="Choosing a style for the smoker"></a>
         </div>
       </article>
+
+      <p class="more-note">More games for mobile and PC are in the works.</p>
     </section>
 
     <section class="section">
