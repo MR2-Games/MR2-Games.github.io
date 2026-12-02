@@ -4,50 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MR2 Games – Indie Games for Mobile &amp; PC</title>
-  <meta name="description" content="MR2 Games – Indie games for mobile and PC. Fun, fair, and built for everyone.">
+  <meta name="description" content="MR2 Games – solo indie game dev for mobile and PC. First game: TastyMeats, a match-3 puzzle on the grill.">
+  <meta name="robots" content="noai, noimageai">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <nav>
-    <div class="nav-brand">MR2 <span>Games</span></div>
-    <ul>
-      <li><a href="#games" class="nav-active" aria-current="page">Games</a></li>
-      <li><a href="privacy-policy.html">Privacy Policy</a></li>
-      <li><a href="imprint.html">Imprint</a></li>
-      <li><a href="mailto:contact@mr2games.com">Contact</a></li>
-    </ul>
-  </nav>
+  <header class="site-header">
+    <nav>
+      <a class="nav-brand" href="index.html">MR2 <span>Games</span></a>
+      <ul>
+        <li><a href="index.html#games" class="nav-active" aria-current="page">Games</a></li>
+        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="imprint.html">Imprint</a></li>
+        <li><a href="mailto:contact@mr2games.com">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <section class="hero">
-    <div class="hero-badge">New Indie Studio</div>
-    <h1>Games made with <span>passion</span></h1>
-    <p>We make indie games for mobile and PC — fun, fair, and built for everyone. We are just getting started, so this site is still growing. More is on the way.</p>
-  </section>
+  <main>
+    <section class="intro">
+      <h1>MR2 Games</h1>
+      <p>Solo indie game dev for mobile and PC.</p>
+    </section>
 
-  <section class="section" id="games">
-    <div class="section-title">Our Games</div>
-    <div class="games-grid">
+    <section class="section" id="games">
+      <h2>Games</h2>
 
-      <div class="game-card">
-        <div class="game-card-icon">🥩</div>
-        <h3>TastyMeats</h3>
-        <p>A sizzling match-3 puzzle! Match juicy meats, break ice blocks, and grill your way through 100+ levels.</p>
-        <p class="game-card-langs">Android &middot; English, Deutsch, Português</p>
-        <span class="badge badge-live">Available on Google Play</span>
-      </div>
+      <article class="feature">
+        <div class="feature-logo">
+          <img src="games/tastymeats/smoky.jpg" width="480" height="480" alt="TastyMeats logo: Smoky, the grill master">
+        </div>
+        <div class="feature-body">
+          <h3>TastyMeats</h3>
+          <p class="game-meta">Match-3 puzzle · Android · English, Deutsch, Português</p>
+          <p>Match-3 on the grill: help Smoky rebuild Grandpa's BBQ hall! Every win earns money, and that money grows the hall step by step.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.mr2games.tastymeats" target="_blank" rel="noopener">
+              Google Play
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
 
-      <!-- Add future games here -->
+      <article class="teaser">
+        <span class="pill">In development</span>
+        <h3>Gin &amp; Gutters</h3>
+        <p>Our next game, coming after TastyMeats. More soon.</p>
+      </article>
+    </section>
 
-    </div>
-  </section>
+    <section class="section">
+      <h2>Contact</h2>
+      <p class="contact-line">Questions or feedback? Write to <a href="mailto:contact@mr2games.com">contact@mr2games.com</a>.</p>
+    </section>
+  </main>
 
   <footer>
     <div class="footer-links">
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="imprint.html">Imprint</a>
       <a href="mailto:contact@mr2games.com">Contact</a>
-      <a href="https://github.com/MR2-Games" target="_blank">GitHub</a>
+      <a href="https://github.com/MR2-Games" target="_blank" rel="noopener">GitHub</a>
     </div>
     <p>&copy; 2026 MR2 Games. All rights reserved.</p>
   </footer>
