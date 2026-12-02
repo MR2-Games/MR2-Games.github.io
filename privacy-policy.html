@@ -1,19 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-title-de="Datenschutzerklärung – MR2 Games" data-title-en="Privacy Policy – MR2 Games">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datenschutzerklärung / Privacy Policy – MR2 Games</title>
+  <title>Datenschutzerklärung – MR2 Games</title>
   <meta name="description" content="Datenschutzerklärung / Privacy Policy for all MR2 Games mobile applications.">
   <link rel="stylesheet" href="style.css">
-  <style>
-    .lang-toggle { display:flex; gap:.5rem; justify-content:center; margin:0 0 1.5rem; }
-    .lang-toggle button {
-      padding:.5rem 1.25rem; cursor:pointer; border:1px solid var(--text-muted, #888);
-      background:transparent; color:inherit; border-radius:6px; font-size:.95rem;
-    }
-    .lang-toggle button.active { background:var(--accent, #4a90d9); color:#fff; border-color:transparent; }
-  </style>
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -21,20 +14,19 @@
     <nav>
       <a class="nav-brand" href="index.html">MR2 <span>Games</span></a>
       <ul>
-        <li><a href="index.html#games">Games</a></li>
-        <li><a href="privacy-policy.html" class="nav-active" aria-current="page">Privacy Policy</a></li>
-        <li><a href="imprint.html">Imprint</a></li>
-        <li><a href="mailto:contact@mr2games.com">Contact</a></li>
+        <li><a href="index.html#games"><span lang="en">Games</span><span lang="de">Spiele</span></a></li>
+        <li><a href="privacy-policy.html" class="nav-active" aria-current="page"><span lang="en">Privacy Policy</span><span lang="de">Datenschutz</span></a></li>
+        <li><a href="imprint.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a></li>
+        <li><a href="mailto:contact@mr2games.com"><span lang="en">Contact</span><span lang="de">Kontakt</span></a></li>
       </ul>
+      <select class="lang-select" aria-label="Language / Sprache">
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+      </select>
     </nav>
   </header>
 
   <div class="policy-container">
-
-    <div class="lang-toggle">
-      <button id="btn-de" type="button" onclick="setLang('de')">Deutsch</button>
-      <button id="btn-en" type="button" onclick="setLang('en')">English</button>
-    </div>
 
     <!-- ================= DEUTSCH ================= -->
     <div id="policy-de" lang="de">
@@ -207,6 +199,10 @@
         <p class="policy-meta">
           Applies to all MR2 Games applications &nbsp;·&nbsp; Last updated: December 2026
         </p>
+        <p class="policy-meta">
+          This English version is a translation for your convenience. If it differs from
+          the German version, the German version applies.
+        </p>
       </div>
 
       <div class="policy-section" id="en-overview">
@@ -362,30 +358,14 @@
 
   <footer>
     <div class="footer-links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="imprint.html">Imprint</a>
-      <a href="mailto:contact@mr2games.com">Contact</a>
+      <a href="privacy-policy.html"><span lang="en">Privacy Policy</span><span lang="de">Datenschutz</span></a>
+      <a href="imprint.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
+      <a href="mailto:contact@mr2games.com"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
       <a href="https://github.com/MR2-Games" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <p>&copy; 2026 MR2 Games. All rights reserved.</p>
+    <p>&copy; 2026 MR2 Games. <span lang="en">All rights reserved.</span><span lang="de">Alle Rechte vorbehalten.</span></p>
   </footer>
 
-  <script>
-    function setLang(l) {
-      document.getElementById('policy-de').style.display = (l === 'de') ? 'block' : 'none';
-      document.getElementById('policy-en').style.display = (l === 'en') ? 'block' : 'none';
-      document.getElementById('btn-de').classList.toggle('active', l === 'de');
-      document.getElementById('btn-en').classList.toggle('active', l === 'en');
-      try { localStorage.setItem('mr2_policy_lang', l); } catch (e) {}
-    }
-    document.addEventListener('DOMContentLoaded', function () {
-      var saved = 'de';
-      try { saved = localStorage.getItem('mr2_policy_lang') || 'de'; } catch (e) {}
-      // Browser-Sprache als Default, falls noch keine Auswahl gespeichert ist.
-      if (!saved && navigator.language && navigator.language.slice(0, 2) === 'en') saved = 'en';
-      setLang(saved);
-    });
-  </script>
 
 </body>
 </html>

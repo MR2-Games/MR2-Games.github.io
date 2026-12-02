@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" data-title-de="Impressum – MR2 Games" data-title-en="Legal Notice – MR2 Games">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +9,7 @@
        soll aber nicht in Suchmaschinen-Treffern auftauchen. -->
   <meta name="robots" content="noindex, follow">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -16,53 +17,54 @@
     <nav>
       <a class="nav-brand" href="index.html">MR2 <span>Games</span></a>
       <ul>
-        <li><a href="index.html#games">Games</a></li>
-        <li><a href="privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="imprint.html" class="nav-active" aria-current="page">Imprint</a></li>
-        <li><a href="mailto:contact@mr2games.com">Contact</a></li>
+        <li><a href="index.html#games"><span lang="en">Games</span><span lang="de">Spiele</span></a></li>
+        <li><a href="privacy-policy.html"><span lang="en">Privacy Policy</span><span lang="de">Datenschutz</span></a></li>
+        <li><a href="imprint.html" class="nav-active" aria-current="page"><span lang="en">Imprint</span><span lang="de">Impressum</span></a></li>
+        <li><a href="mailto:contact@mr2games.com"><span lang="en">Contact</span><span lang="de">Kontakt</span></a></li>
       </ul>
+      <select class="lang-select" aria-label="Language / Sprache">
+        <option value="en">English</option>
+        <option value="de">Deutsch</option>
+      </select>
     </nav>
   </header>
 
   <div class="policy-container">
 
     <div class="policy-header">
-      <h1>Impressum</h1>
-      <p class="policy-meta">
-        Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)
-      </p>
+      <h1><span lang="de">Impressum</span><span lang="en">Legal Notice</span></h1>
+      <p class="policy-meta" lang="de">Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)</p>
+      <p class="policy-meta" lang="en">Information according to § 5 DDG (German Digital Services Act)</p>
     </div>
 
     <div class="policy-section">
-      <h2>Anbieter</h2>
+      <h2><span lang="de">Anbieter</span><span lang="en">Provider</span></h2>
       <p>
         Nico Greffin<br>
         MR2 Games<br>
         Parkstraße 10<br>
         65307 Bad Schwalbach<br>
-        Deutschland
+        <span lang="de">Deutschland</span><span lang="en">Germany</span>
       </p>
     </div>
 
     <div class="policy-section">
-      <h2>Kontakt / Contact</h2>
+      <h2><span lang="de">Kontakt</span><span lang="en">Contact</span></h2>
       <div class="contact-box">
-        <p>E-Mail: <a href="mailto:contact@mr2games.com">contact@mr2games.com</a></p>
-        <p>Telefon / Phone: <a href="tel:+491636675506">+49 163 6675506</a></p>
+        <p><span lang="de">E-Mail</span><span lang="en">Email</span>: <a href="mailto:contact@mr2games.com">contact@mr2games.com</a></p>
+        <p><span lang="de">Telefon</span><span lang="en">Phone</span>: <a href="tel:+491636675506">+49 163 6675506</a></p>
       </div>
-      <p style="margin-top:1rem; color: var(--text-muted); font-size:.875rem;">
-        Anfragen werden in der Regel innerhalb von 48 Stunden beantwortet. /
-        Inquiries are usually answered within 48 hours.
-      </p>
+      <p class="policy-note" lang="de">Anfragen werden in der Regel innerhalb von 48 Stunden beantwortet.</p>
+      <p class="policy-note" lang="en">Inquiries are usually answered within 48 hours.</p>
     </div>
 
     <div class="policy-section">
-      <h2>Verbraucherstreitbeilegung</h2>
-      <p>
+      <h2><span lang="de">Verbraucherstreitbeilegung</span><span lang="en">Consumer Dispute Resolution</span></h2>
+      <p lang="de">
         Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren
         vor einer Verbraucherschlichtungsstelle teilzunehmen.
       </p>
-      <p style="margin-top:1rem; color: var(--text-muted); font-size:.95rem;">
+      <p lang="en">
         We are neither willing nor obliged to participate in dispute resolution
         proceedings before a consumer arbitration board.
       </p>
@@ -72,12 +74,12 @@
 
   <footer>
     <div class="footer-links">
-      <a href="privacy-policy.html">Privacy Policy</a>
-      <a href="imprint.html">Imprint</a>
-      <a href="mailto:contact@mr2games.com">Contact</a>
+      <a href="privacy-policy.html"><span lang="en">Privacy Policy</span><span lang="de">Datenschutz</span></a>
+      <a href="imprint.html"><span lang="en">Imprint</span><span lang="de">Impressum</span></a>
+      <a href="mailto:contact@mr2games.com"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
       <a href="https://github.com/MR2-Games" target="_blank" rel="noopener">GitHub</a>
     </div>
-    <p>&copy; 2026 MR2 Games. All rights reserved.</p>
+    <p>&copy; 2026 MR2 Games. <span lang="en">All rights reserved.</span><span lang="de">Alle Rechte vorbehalten.</span></p>
   </footer>
 
 </body>
