@@ -182,28 +182,24 @@ main {
 
 /* ── SPIEL AUF DER STARTSEITE ── */
 .feature {
+    display: grid;
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 2rem;
+    align-items: center;
+    padding: 1.75rem;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    overflow: hidden;
     background: var(--bg);
     box-shadow: 0 1px 2px rgba(20, 40, 25, 0.04), 0 8px 24px rgba(20, 40, 25, 0.06);
 }
-.feature-banner img {
+.feature-logo img {
     width: 100%;
     height: auto;
-    aspect-ratio: 1024 / 500;
-    object-fit: cover;
-}
-.feature-body {
-    padding: 1.5rem 1.5rem 1.25rem;
 }
 .feature h3 {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     font-weight: 800;
     line-height: 1.25;
-}
-.feature h3 a {
-    color: var(--text);
 }
 .game-meta {
     color: var(--text-muted);
@@ -211,34 +207,18 @@ main {
     margin: 0.15rem 0 0.6rem;
 }
 .feature-body p {
-    max-width: 640px;
+    max-width: 560px;
 }
 
-.shots-mini {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 0.6rem;
-    padding: 0 1.5rem 1.5rem;
-}
-.shots-mini img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 1px solid var(--border);
-}
-
-@media (max-width: 560px) {
-    .feature-body {
-        padding: 1.25rem 1.25rem 1rem;
+@media (max-width: 640px) {
+    .feature {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+        padding: 1.5rem 1.25rem;
     }
-    .shots-mini {
-        grid-template-columns: 1fr 1fr;
-        padding: 0 1.25rem 1.25rem;
-    }
-    .shots-mini a:nth-child(3) {
-        display: none;
+    .feature-logo {
+        max-width: 240px;
+        margin: 0 auto;
     }
 }
 
@@ -275,136 +255,6 @@ main {
 
 .contact-line {
     color: var(--text-muted);
-}
-
-/* ── SPIELSEITE ── */
-.back-link {
-    display: inline-block;
-    margin-top: 1.75rem;
-    font-size: 0.92rem;
-    font-weight: 600;
-}
-
-.game-hero {
-    margin-top: 1rem;
-}
-.game-hero img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1024 / 500;
-    object-fit: cover;
-    border-radius: var(--radius);
-}
-
-.game-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 300px;
-    gap: 2.5rem;
-    padding: 2.25rem 0 1rem;
-}
-@media (max-width: 820px) {
-    .game-layout {
-        grid-template-columns: 1fr;
-        gap: 1.75rem;
-    }
-}
-
-.game-main h1 {
-    font-size: clamp(2rem, 6vw, 2.6rem);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-}
-.lead {
-    font-size: 1.15rem;
-    font-weight: 600;
-    margin: 0.5rem 0 1.25rem;
-}
-.game-main p {
-    margin-bottom: 1rem;
-    max-width: 640px;
-}
-
-.highlights {
-    list-style: none;
-    display: grid;
-    gap: 1rem;
-    margin-top: 1.5rem;
-}
-.highlights li {
-    padding-left: 1rem;
-    border-left: 3px solid var(--accent);
-}
-.highlights strong {
-    display: block;
-}
-.highlights span {
-    color: var(--text-muted);
-}
-
-.factbox {
-    align-self: start;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 1.25rem 1.35rem 1.35rem;
-}
-.factbox h2 {
-    font-size: 0.78rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--text-muted);
-    margin-bottom: 0.85rem;
-}
-.factbox dl {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 0.55rem 1rem;
-    font-size: 0.93rem;
-}
-.factbox dt {
-    color: var(--text-muted);
-}
-.factbox dd {
-    font-weight: 600;
-}
-.factbox .btn {
-    width: 100%;
-    justify-content: center;
-    margin-top: 1.25rem;
-}
-.factbox .small-link {
-    display: block;
-    text-align: center;
-    font-size: 0.88rem;
-    margin-top: 0.75rem;
-}
-
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem 1.25rem;
-}
-@media (max-width: 600px) {
-    .gallery {
-        grid-template-columns: 1fr;
-    }
-}
-.gallery figure {
-    margin: 0;
-}
-.gallery img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-}
-.gallery figcaption {
-    color: var(--text-muted);
-    font-size: 0.92rem;
-    margin-top: 0.5rem;
 }
 
 /* ── FOOTER ── */
