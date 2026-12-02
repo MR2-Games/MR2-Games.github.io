@@ -77,6 +77,24 @@ nav ul a.nav-active {
     font-weight: 600;
 }
 
+/* Handy: Logo oben, Links darunter, nichts wird abgeschnitten */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 0.6rem;
+        padding: 0.9rem 1rem;
+    }
+    nav ul {
+        gap: 1.25rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0;
+    }
+    nav ul a {
+        white-space: nowrap;
+    }
+}
+
 /* ── HERO ── */
 .hero {
     text-align: center;
@@ -175,6 +193,10 @@ nav ul a.nav-active {
     color: var(--text-muted);
     font-size: 0.875rem;
     margin-bottom: 1rem;
+}
+.game-card p.game-card-langs {
+    font-size: 0.8rem;
+    margin-top: -0.5rem;
 }
 
 .badge {
